@@ -17,9 +17,9 @@ I'm also interested in finance data: market data, controlling, M&A analytics.
   
 ## Certifications
 - AWS Certified Data Engineer, Databricks Certified Data Engineer Associate, Oracle Database SQL Certified Associate
-
+  
 ## Contact
-LinkedIn: [lien](https://www.linkedin.com/in/ismaelzang/) | Email: ismaelzang.pro@gmail.com
+LinkedIn: [link](https://www.linkedin.com/in/ismaelzang/) | Email: ismaelzang.pro@gmail.com
 
 <!--
 **ismaelzang/ismaelzang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
