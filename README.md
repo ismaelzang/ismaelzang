@@ -10,7 +10,7 @@ I'm also interested in finance data: market data, controlling, M&A analytics.
 - Platforms: Azure, AWS, Databricks, Snowflake
   
 ## Featured projects
-- [agrifood-co2-emissions]((https://github.com/ismaelzang/agrifood-co2-emissions)) - agri-food CO2 project
+- [agrifood-co2-emissions](https://github.com/ismaelzang/agrifood-co2-emissions) - agri-food CO2 project
 - [nuclear-plant-sensor-analysis](https://github.com/ismaelzang/nuclear-plant-sensor-analysis) - PySpark analysis of nuclear plant sensor data
 - [formula1-databricks-etl](https://github.com/ismaelzang/formula1-databricks-etl) - Formula 1 ETL pipeline and analysis
 - [hadoop-mapreduce-astro-analysis](https://github.com/ismaelzang/hadoop-mapreduce-astro-analysis) - Hadoop MapReduce word count and parallel linear fit
