@@ -8,16 +8,17 @@ I'm also interested in finance data: market data, controlling, M&A analytics.
 - Languages: Python, SQL, Scala, PySpark
 - Orchestration: Apache Airflow, Azure Data Factory
 - Platforms: Azure, AWS, Databricks, Snowflake
-- 
+  
 ## Featured projects
-- [elt-finance-pipeline](lien) - Daily market data pipeline with Airflow and dbt
-- [pyspark-nyc-taxi](lien) - Large-scale batch processing with PySpark
--
+- [agrifood-co2-emissions](link) - agri-food CO2 project
+- [nuclear-plant-sensor-analysis](link) - PySpark analysis of nuclear plant sensor data
+- [formula1-databricks-etl](link) - Formula 1 ETL pipeline and analysis
+- [hadoop-mapreduce-astro-analysis](link) - Hadoop MapReduce word count and parallel linear fit
 
   
 ## Certifications
-- AWS ..., Databricks ..., Oracle ... (mets les intitulés exacts)
-- 
+- AWS Certified Data Engineer, Databricks Certified Data Engineer Associate, Oracle Database SQL Certified Associate
+
 ## Contact
 LinkedIn: [lien](https://www.linkedin.com/in/ismaelzang/) | Email: ismaelzang.pro@gmail.com
 
